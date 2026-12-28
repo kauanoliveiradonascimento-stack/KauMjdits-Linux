@@ -29,7 +29,7 @@
 
 Abre arquivos APK, XAPK, APKS e APKM.
 
-<sub>Prévia do novo visual, em desenvolvimento. A versão atual tem as mesmas áreas, com outra aparência.</sub>
+<sub>Imagens de referência do visual. No programa, valores, jogos e alguns detalhes podem ser diferentes.</sub>
 
 ## Instalar
 
