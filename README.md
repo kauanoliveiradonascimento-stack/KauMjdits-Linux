@@ -1,120 +1,116 @@
 <div align="center">
 
-<img src="imagens/logo.png" width="120" alt="Logotipo da port KauMjdits">
+<img src="imagens/capa.webp" alt="Port Linux por KauMjdits">
 
-# BlueStacks KauMjdits para Linux
+### Android no Linux, com teclado e mouse.
 
-**Port independente e não oficial, com janela, mapeador de teclas e motor feitos para Linux.**
+<a href="https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest"><img src="imagens/baixar-pt.svg" width="260" alt="Baixar para Linux"></a>
 
-**Português** · [English](README.en.md)
-
-### [⬇️ Baixar a versão mais recente](https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest)
-
-[Instalar](#instalar) · [Compatibilidade](#compatibilidade) · [Problemas comuns](#problemas-comuns) · [Discord](https://discord.gg/X2QV6Q5AfA) · [TikTok](https://www.tiktok.com/@kaumjdits)
+[Discord](https://discord.gg/X2QV6Q5AfA) · [TikTok](https://www.tiktok.com/@kaumjdits) · [English](README.en.md)
 
 </div>
 
-> [!IMPORTANT]
-> Projeto independente. Não tem ligação, patrocínio nem aprovação da BlueStacks (now.gg), da Garena ou do Google. As marcas pertencem aos seus donos.
+## O que tem
 
-![Tela inicial](imagens/inicio.png)
+<table>
+<tr>
+<td width="50%" valign="top"><img src="imagens/editor.webp" alt="Mapeador"><br><b>Mapeador</b><br>Teclado, mouse e perfis por jogo.</td>
+<td width="50%" valign="top"><img src="imagens/desempenho.webp" alt="Desempenho"><br><b>Desempenho</b><br>Processador, memória e limite de FPS ao seu gosto.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="imagens/graficos.webp" alt="Gráficos"><br><b>Gráficos</b><br>Resolução e qualidade das texturas.</td>
+<td width="50%" valign="top"><img src="imagens/controles.webp" alt="Controles"><br><b>Controles</b><br>DPI, cursor e controle de videogame.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="imagens/audio.webp" alt="Áudio"><br><b>Áudio</b><br>Som e microfone, com tratamento de voz.</td>
+<td width="50%" valign="top"><img src="imagens/instancias.webp" alt="Instâncias"><br><b>Instâncias</b><br>Mais de um Android, cada um com seus apps.</td>
+</tr>
+</table>
 
-## O que ele faz
+Abre arquivos APK, XAPK, APKS e APKM.
 
-- **Android em máquina virtual (KVM)**, com o SELinux do Android ativo.
-- **Mapeador de teclado e mouse** com editor, perfis por jogo e suspensão pelo próprio usuário.
-- **Configurações gráficas:** resolução, limite de FPS e qualidade das texturas.
-- **Várias instâncias**, com gerenciador próprio.
-- **Instala APK, XAPK, APKS e APKM** escolhidos por você.
-- **Repouso dos apps parados**, com escolha por app.
-- **Som e microfone**, com tratamento de voz.
-- **Desinstalar à vista**, dentro das configurações.
-
-| Gráficos | Controles |
-|---|---|
-| ![Aba Gráficos](imagens/graficos.png) | ![Aba Controles](imagens/controles.png) |
-
-## Requisitos
-
-| | Mínimo | Recomendado |
-|---|---|---|
-| Sistema | Linux de 64 bits | Linux de 64 bits atualizado |
-| Processador | Intel ou AMD de 64 bits com `cx16` | 6 núcleos ou mais, com virtualização ligada na BIOS |
-| Memória | 8 GB | 16 GB |
-| Espaço | 5 GB livres, mais os jogos | SSD |
-| Vídeo | AMD ou Intel com OpenGL | AMD com Vulkan |
-
-Sem virtualização (SVM ou VT-x) o programa usa um modo compatível, muito mais lento, que só serve para jogos leves.
-
-## Compatibilidade
-
-**O instalador passou em máquina virtual nestes sistemas:** Debian 11, 12 e 13, Ubuntu 22.04 e 24.04, Linux Mint 27, Zorin OS 18.2, MX Linux 25.4, antiX, Devuan 6, Fedora 45, Bazzite, Rocky 9, AlmaLinux 10, openSUSE, Arch, Manjaro 26.1, SteamOS, Gentoo, Void, Alpine, Slackware e NixOS 26.11. O teste abre o Android, usa a internet, atualiza por cima e remove.
-
-| Item | Situação |
-|---|---|
-| CachyOS com KDE Plasma e placa AMD RX 6600 | uso diário num computador real |
-| GNOME, KDE, XFCE e Sway | testados em máquina virtual |
-| Hyprland | só a janela do emulador foi testada, sem o instalador |
-| Placas Intel | **não testadas** em aparelho real |
-| Placas NVIDIA | **não testadas** |
-| ARM64 | **experimental**, testado só em ARM64 emulado; não serve para jogos |
-| Linux de 32 bits | não funciona |
+<sub>Prévia do novo visual, em desenvolvimento. A versão atual tem as mesmas áreas, com outra aparência.</sub>
 
 ## Instalar
 
-1. Baixe `BlueStacks-KauMjdits-Linux.run` em [Releases](https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest).
-2. Confira o arquivo (opcional, recomendado):
-   ```bash
-   sha256sum -c SHA256SUMS
-   ```
-3. Dê dois cliques nele. Se não abrir, permita executar como programa nas propriedades do arquivo, ou use o terminal:
-   ```bash
-   sh BlueStacks-KauMjdits-Linux.run
-   ```
+1. Baixe o arquivo `.run`.
+2. Dê dois cliques nele. Se não abrir, permita executar como programa nas propriedades do arquivo.
+3. Siga o instalador. Não use `sudo`.
 
-Não use `sudo`. Tudo fica na sua pasta pessoal e nenhuma biblioteca do seu Linux é trocada.
+**Precisa de:** Linux de 64 bits, 8 GB de memória, 5 GB livres e placa AMD ou Intel. **Para jogar bem:** 16 GB, SSD e virtualização ligada na BIOS.
 
-Para saber antes se o computador serve, sem instalar nada:
+**Para remover:** Configurações → Desinstalar.
+
+## Dúvidas
+
+<details>
+<summary><b>Funciona no meu Linux?</b></summary>
+<br>
+
+Passou em máquina virtual em 23 sistemas: Debian 11, 12 e 13, Ubuntu 22.04 e 24.04, Mint 27, Zorin 18.2, MX 25.4, antiX, Devuan 6, Fedora 45, Bazzite, Rocky 9, AlmaLinux 10, openSUSE, Arch, Manjaro 26.1, SteamOS, Gentoo, Void, Alpine, Slackware e NixOS 26.11.
+
+| Ambiente | Situação |
+|---|---|
+| KDE Plasma com AMD RX 6600 | uso diário em PC real |
+| GNOME, XFCE e Sway | testados em máquina virtual |
+| Hyprland | testada só a janela, sem o instalador |
+| Placas NVIDIA e Intel | ainda não testadas em PC real |
+| ARM64 | experimental, não serve para jogos |
+| Linux de 32 bits | não funciona |
+
+Para testar o seu PC sem instalar: `sh BlueStacks-KauMjdits-Linux.run --diagnostico`
+
+</details>
+
+<details>
+<summary><b>Está lento</b></summary>
+<br>
+
+Ligue a virtualização na BIOS (SVM no AMD, VT-x no Intel). Sem ela, só jogos leves funcionam.
+
+</details>
+
+<details>
+<summary><b>Meu jogo aceita?</b></summary>
+<br>
+
+Cada jogo decide se aceita emuladores. A port não esconde que é um emulador, não tem trapaça e não promete proteção contra bloqueio de conta.
+
+</details>
+
+<details>
+<summary><b>É seguro?</b></summary>
+<br>
+
+Não há anúncios nem rastreamento feito pela port. Baixe só daqui e, se quiser, confira o arquivo:
 
 ```bash
-sh BlueStacks-KauMjdits-Linux.run --diagnostico
+sha256sum -c SHA256SUMS
+sh BlueStacks-KauMjdits-Linux.run --verificar
 ```
 
-## Desinstalar
+Impressão digital da chave: `8B7A 8CDB 3697 100D 3E78 D101 1F26 9167`
 
-Abra **Configurações → Desinstalar**.
+O Android 9 usado tem correções de segurança até agosto de 2019: evite abrir banco nele.
 
-## Problemas comuns
+</details>
 
-| Problema | O que fazer |
-|---|---|
-| Dois cliques não abrem | O navegador tira a permissão de executar. Veja o passo 3 acima. |
-| Muito lento para abrir | Ligue a virtualização na BIOS (SVM no AMD, VT-x no Intel). |
-| O jogo não aceita emulador | É decisão do jogo. Este programa não esconde que é um emulador. |
-| Tecla presa ou câmera estranha | Suspenda e retome o mapeador pelo atalho do seu perfil. |
-| Outro problema | Rode o `--diagnostico` e peça ajuda no [Discord](https://discord.gg/X2QV6Q5AfA). |
+Outra dúvida? Pergunte no [Discord](https://discord.gg/X2QV6Q5AfA).
 
-## Segurança e privacidade
+## Apoie
 
-- Cada versão traz `SHA256SUMS`, e o instalador é assinado. Impressão digital oficial da chave: `8B7A 8CDB 3697 100D 3E78 D101 1F26 9167`.
-- Para conferir a assinatura: `sh BlueStacks-KauMjdits-Linux.run --verificar`.
-- Baixe somente desta página.
-- O programa não exibe anúncios nem rastreia você. Os apps que você instalar seguem as regras deles.
-- O Android 9 usado tem correções de segurança até agosto de 2019. Evite usá-lo para banco e contas sensíveis.
-- Não há trapaça, macro automática, disfarce de emulador nem promessa contra bloqueio de conta.
+O projeto é gratuito. Se quiser ajudar, use o Pix:
 
-Achou uma falha? Veja [SECURITY.md](SECURITY.md).
+<img src="imagens/pix.png" width="150" alt="QR code do Pix">
 
-## Comunidade e apoio
+`5073c44d-f5f8-4adc-bf4d-fd35872fce85`
 
-[Discord KAU LABS](https://discord.gg/X2QV6Q5AfA) · [TikTok @kaumjdits](https://www.tiktok.com/@kaumjdits)
+---
 
-O projeto é gratuito. Quem quiser pode apoiar por Pix, sem receber nada em troca:
+<div align="center">
 
-<img src="imagens/pix.png" width="180" alt="QR code do Pix">
+<img src="imagens/icone.png" width="72" alt="KauMjdits">
 
-Chave aleatória: `5073c44d-f5f8-4adc-bf4d-fd35872fce85`
+<sub>Projeto independente, sem ligação com BlueStacks, Garena ou Google. As marcas são dos seus donos. [Licenças](LICENCAS.md) · [Segurança](SECURITY.md)</sub>
 
-## Licenças
-
-Veja [LICENCAS.md](LICENCAS.md).
+</div>
