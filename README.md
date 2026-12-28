@@ -10,7 +10,7 @@
 
 ### [⬇️ Baixar a versão mais recente](https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest)
 
-[Instalar](#instalar) · [Compatibilidade](#compatibilidade) · [Problemas comuns](#problemas-comuns) · [Discord](https://discord.gg/X2QV6Q5AfA)
+[Instalar](#instalar) · [Compatibilidade](#compatibilidade) · [Problemas comuns](#problemas-comuns) · [Discord](https://discord.gg/X2QV6Q5AfA) · [TikTok](https://www.tiktok.com/@kaumjdits)
 
 </div>
 
@@ -107,7 +107,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 
 ## Comunidade e apoio
 
-[Discord KAU LABS](https://discord.gg/X2QV6Q5AfA)
+[Discord KAU LABS](https://discord.gg/X2QV6Q5AfA) · [TikTok @kaumjdits](https://www.tiktok.com/@kaumjdits)
 
 O projeto é gratuito. Quem quiser pode apoiar por Pix, sem receber nada em troca:
 
