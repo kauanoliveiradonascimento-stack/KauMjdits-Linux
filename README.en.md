@@ -1,53 +1,84 @@
 <div align="center">
 
-<img src="imagens/capa.webp" alt="Port Linux by KauMjdits">
+<img src="imagens/capa-en.webp" alt="BlueStacks on Linux: unofficial port by KauMjdits">
 
-### Android on Linux, with keyboard and mouse.
+# BlueStacks for Linux: Android emulator for gaming
 
-<a href="https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest"><img src="imagens/baixar-en.svg" width="260" alt="Download for Linux"></a>
+**Unofficial Linux port of BlueStacks 5.** Android games and apps on your PC, with keyboard and mouse, no Windows and no Wine.
+
+<a href="https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest"><img src="imagens/baixar-en.svg" width="260" alt="Download the Android emulator for Linux"></a>
 
 [Discord](https://discord.gg/X2QV6Q5AfA) · [TikTok](https://www.tiktok.com/@kaumjdits) · [Português](README.md)
+
+<img src="imagens/inicio.webp" width="800" alt="BlueStacks home screen on Linux, with Play Store and Chrome">
 
 </div>
 
 ## What you get
 
+- **Key mapping:** keyboard, mouse and gamepad, with a profile for each game.
+- **Play Store** and **APK, XAPK, APKS and APKM** files.
+- **Multiple instances:** more than one Android, each with its own apps.
+- **Performance your way:** cores, memory, and FPS with or without a limit.
+- **OpenGL and Vulkan**, with KVM acceleration.
+- **Microphone** with noise reduction and echo cancellation.
+
+The interface is mostly in Portuguese for now.
+
+## Screenshots
+
+<img src="imagens/mapeador.webp" alt="Key mapping editor of the Android emulator on Linux">
+
+<sub>Key mapping editor, open over a test game.</sub>
+
 <table>
 <tr>
-<td width="50%" valign="top"><img src="imagens/editor.webp" alt="Mapper"><br><b>Mapper</b><br>Keyboard, mouse and per-game profiles.</td>
-<td width="50%" valign="top"><img src="imagens/desempenho.webp" alt="Performance"><br><b>Performance</b><br>Processor, memory and FPS limit your way.</td>
+<td width="50%" valign="top"><img src="imagens/desempenho.webp" alt="Performance settings: processor, memory and FPS"><br><b>Performance</b><br>Processor, memory and FPS limit.</td>
+<td width="50%" valign="top"><img src="imagens/graficos.webp" alt="Graphics settings: resolution, OpenGL and Vulkan"><br><b>Graphics</b><br>Resolution, graphics card and texture quality.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="imagens/graficos.webp" alt="Graphics"><br><b>Graphics</b><br>Resolution and texture quality.</td>
-<td width="50%" valign="top"><img src="imagens/controles.webp" alt="Controls"><br><b>Controls</b><br>DPI, cursor and gamepad.</td>
+<td width="50%" valign="top"><img src="imagens/controles.webp" alt="Mouse, DPI and cursor settings"><br><b>Controls</b><br>Mouse DPI, cursor and gamepad.</td>
+<td width="50%" valign="top"><img src="imagens/audio.webp" alt="Sound and microphone settings"><br><b>Audio</b><br>Sound and microphone, with voice processing.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="imagens/audio.webp" alt="Audio"><br><b>Audio</b><br>Sound and microphone, with voice processing.</td>
-<td width="50%" valign="top"><img src="imagens/instancias.webp" alt="Instances"><br><b>Instances</b><br>More than one Android, each with its own apps.</td>
+<td width="50%" valign="top"><img src="imagens/instancias.webp" alt="Android instance manager"><br><b>Instances</b><br>Create, copy and open more than one Android.</td>
+<td width="50%" valign="top"><img src="imagens/sistema.webp" alt="Storage and privacy settings"><br><b>System</b><br>Disk space, backup and privacy.</td>
 </tr>
 </table>
 
-Opens APK, XAPK, APKS and APKM files. The interface is in Portuguese.
+<sub>Real screenshots of the program, version of 28 December 2026.</sub>
 
-<sub>Preview of the new look, in development. The current version has the same areas with a different appearance.</sub>
+## How to install on Linux
 
-## Install
-
-1. Download the `.run` file.
+1. Download the `.run` file. It is the same for Ubuntu, Linux Mint, Debian, Fedora, Arch and the others.
 2. Double-click it. If it does not open, allow it to run as a program in the file properties.
 3. Follow the installer. Do not use `sudo`.
 
-**You need:** 64-bit Linux, 8 GB of memory, 5 GB free and AMD or Intel graphics. **To play well:** 16 GB, an SSD and virtualization enabled in the BIOS.
+| | To open | To play well |
+|---|---|---|
+| System | 64-bit Linux | the same |
+| Memory | 8 GB | 16 GB |
+| Disk | 5 GB free | SSD |
+| Graphics card | AMD or Intel | AMD RX 6600, the one tested |
+| Virtualization in the BIOS | optional, but slow without it | enabled |
 
 **To remove:** Configurações → Desinstalar (Settings → Uninstall).
 
-## Questions
+## Frequently asked questions
 
 <details>
-<summary><b>Does it work on my Linux?</b></summary>
+<summary><b>Is there a BlueStacks for Linux?</b></summary>
 <br>
 
-It passed in virtual machines on 23 systems: Debian 11, 12 and 13, Ubuntu 22.04 and 24.04, Mint 27, Zorin 18.2, MX 25.4, antiX, Devuan 6, Fedora 45, Bazzite, Rocky 9, AlmaLinux 10, openSUSE, Arch, Manjaro 26.1, SteamOS, Gentoo, Void, Alpine, Slackware and NixOS 26.11.
+The BlueStacks company does not offer a Linux version. This project is an **unofficial** port, made by KauMjdits from BlueStacks 5.22: the window, key mapper and engine were rebuilt for Linux, without Wine.
+
+</details>
+
+<details>
+<summary><b>Does it work on Ubuntu, Linux Mint, Debian, Fedora and Arch?</b></summary>
+<br>
+
+It passed in virtual machines on 23 systems: Debian 11, 12 and 13, Ubuntu 22.04 and 24.04, Linux Mint 27, Zorin OS 18.2, MX Linux 25.4, antiX, Devuan 6, Fedora 45, Bazzite, Rocky Linux 9, AlmaLinux 10, openSUSE, Arch Linux, Manjaro 26.1, SteamOS, Gentoo, Void, Alpine, Slackware and NixOS 26.11.
 
 | Environment | Status |
 |---|---|
@@ -63,26 +94,36 @@ To check your PC without installing: `sh BlueStacks-KauMjdits-Linux.run --diagno
 </details>
 
 <details>
-<summary><b>It is slow</b></summary>
+<summary><b>Can I play Free Fire on Linux?</b></summary>
 <br>
 
-Enable virtualization in the BIOS (SVM on AMD, VT-x on Intel). Without it, only light games work.
+Free Fire opens, with keyboard and mouse, and is played on the author's PC. Garena decides whether to accept emulators, and that can change. The port does not hide that it is an emulator, has no cheats and **does not guarantee protection against account bans**.
 
 </details>
 
 <details>
-<summary><b>Does my game accept it?</b></summary>
+<summary><b>How is it different from Waydroid, Genymotion, LDPlayer and Nox?</b></summary>
 <br>
 
-Each game decides whether to accept emulators. The port does not hide that it is an emulator, has no cheats and does not promise protection against account bans.
+- **Waydroid:** runs Android in a container, directly on the Linux kernel. Here Android runs in a virtual machine and key mapping is built in.
+- **Genymotion:** aimed at people who develop and test apps.
+- **LDPlayer and Nox:** made for Windows.
 
 </details>
 
 <details>
-<summary><b>Is it safe?</b></summary>
+<summary><b>The emulator is slow. What can I do?</b></summary>
 <br>
 
-The port itself has no ads and no tracking. Download only from here and, if you like, check the file:
+Enable virtualization in the BIOS (SVM on AMD, VT-x on Intel). Without it, only light games work. Then open Configurações → Desempenho (Settings → Performance) and apply the recommended settings.
+
+</details>
+
+<details>
+<summary><b>Is it free? Is it safe?</b></summary>
+<br>
+
+It is free. The port itself has no ads and no tracking. Download only from here and, if you like, check the file:
 
 ```bash
 sha256sum -c SHA256SUMS
@@ -111,6 +152,6 @@ The project is free. If you want to help, use Pix (Brazil):
 
 <img src="imagens/icone.png" width="72" alt="KauMjdits">
 
-<sub>Independent project, not affiliated with BlueStacks, Garena or Google. Trademarks belong to their owners. [Licences](LICENCAS.md) · [Security](SECURITY.md)</sub>
+<sub>Unofficial, independent port, not affiliated with BlueStacks, Garena or Google. Trademarks belong to their owners. [Licences](LICENCAS.md) · [Security](SECURITY.md)</sub>
 
 </div>
