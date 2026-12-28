@@ -6,7 +6,7 @@
 
 **Port não oficial do BlueStacks 5 para Linux.** Jogos e apps de Android no PC, com teclado e mouse, sem Windows e sem Wine.
 
-<a href="https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest"><img src="imagens/baixar-pt.svg" width="260" alt="Baixar o emulador Android para Linux"></a>
+<a href="https://github.com/kauanoliveiradonascimento-stack/KauMjdits-Linux/releases/latest/download/BlueStacks-KauMjdits-Linux.run"><img src="imagens/baixar-pt.svg" width="260" alt="Baixar o emulador Android para Linux"></a>
 
 [Discord](https://discord.gg/X2QV6Q5AfA) · [TikTok](https://www.tiktok.com/@kaumjdits) · [English](README.en.md)
 
